@@ -1,0 +1,161 @@
+
+=== RCNN (Yu et al. 2020)
+
+=== InfGCN (Zhao et al. 2020)
+
+=== CGNN (Zhang et al. 2022)
+E:\Honors Project\Implementation Codes\Third_Phase\weighted_model_hybrid_global_local\review edits\03_ml_baselines\published_models.py:163: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:855.)
+  return torch.sparse_coo_tensor(np.vstack([M.row, M.col]), M.data.astype(np.float32), M.shape).coalesce()
+
+=== LCNN (Ahmad et al. 2024)
+C:\Users\ALBIN JOHN\AppData\Roaming\Python\Python313\site-packages\torch\nn\modules\conv.py:560: UserWarning: Using padding='same' with even kernel lengths and odd dilation may require a zero-padded copy of the input be created (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\native\Convolution.cpp:1105.)
+  return F.conv2d(
+  [lcnn s44] ep    1 loss 17847.4660 val tau20 -0.0156 (best -0.0156 @ 1) 57s
+  [lcnn s44] ep    2 loss 3311.7227 val tau20 0.2252 (best 0.2252 @ 2) 114s
+  [lcnn s44] ep    3 loss 304.9451 val tau20 0.3194 (best 0.3194 @ 3) 170s
+  [lcnn s44] ep    4 loss 509.9924 val tau20 0.3114 (best 0.3194 @ 3) 227s
+  [lcnn s44] ep    5 loss 48.9833 val tau20 0.0062 (best 0.3194 @ 3) 285s
+  [lcnn s44] ep    6 loss 15.1723 val tau20 -0.2183 (best 0.3194 @ 3) 343s
+  [lcnn s44] ep    7 loss 1.7819 val tau20 0.3075 (best 0.3194 @ 3) 400s
+  [lcnn s44] ep    8 loss 3.3278 val tau20 -0.1771 (best 0.3194 @ 3) 458s
+  [lcnn s44] ep    9 loss 16.0465 val tau20 -0.3228 (best 0.3194 @ 3) 517s
+  [lcnn s44] ep   10 loss 1.5821 val tau20 0.3455 (best 0.3455 @ 10) 573s
+  [lcnn s44] ep   11 loss 1.7024 val tau20 0.2754 (best 0.3455 @ 10) 631s
+  [lcnn s44] ep   12 loss 4.8090 val tau20 0.2441 (best 0.3455 @ 10) 697s
+  [lcnn s44] ep   13 loss 0.9391 val tau20 -0.1546 (best 0.3455 @ 10) 772s
+  [lcnn s44] ep   14 loss 1.4395 val tau20 0.3939 (best 0.3939 @ 14) 839s
+  [lcnn s44] ep   15 loss 1.0997 val tau20 0.2403 (best 0.3939 @ 14) 902s
+  [lcnn s44] ep   16 loss 1.1509 val tau20 0.3658 (best 0.3939 @ 14) 967s
+  [lcnn s44] ep   17 loss 0.2258 val tau20 0.3240 (best 0.3939 @ 14) 1046s
+  [lcnn s44] ep   18 loss 0.7921 val tau20 0.3849 (best 0.3939 @ 14) 1109s
+  [lcnn s44] ep   19 loss 0.2960 val tau20 0.1647 (best 0.3939 @ 14) 1165s
+  [lcnn s44] ep   20 loss 3.8928 val tau20 -0.2998 (best 0.3939 @ 14) 1223s
+  [lcnn s44] ep   21 loss 1.9583 val tau20 0.3321 (best 0.3939 @ 14) 1278s
+  [lcnn s44] ep   22 loss 0.3230 val tau20 0.2706 (best 0.3939 @ 14) 1334s
+  [lcnn s44] ep   23 loss 2.4149 val tau20 0.2753 (best 0.3939 @ 14) 1392s
+  [lcnn s44] ep   24 loss 2.9564 val tau20 -0.1717 (best 0.3939 @ 14) 1448s
+
+=== AGNN (Xiong et al. 2024)
+E:\Honors Project\Implementation Codes\Third_Phase\weighted_model_hybrid_global_local\review edits\03_ml_baselines\run_published_baselines.py:81: RuntimeWarning: Mean of empty slice
+  return float(np.nanmean([cr.tau20(predict_fn(f), labels(f)) for f in VAL]))
+  [agnn s42] ep   10 loss 10939.0842 val tau20 -inf (best -inf @ 10) 12s
+  [agnn s42] ep   20 loss 10936.5339 val tau20 -inf (best -inf @ 10) 13s
+  [agnn s42] ep   30 loss 10935.3706 val tau20 -inf (best -inf @ 10) 14s
+  [agnn s42] ep   40 loss 10935.0187 val tau20 -inf (best -inf @ 10) 15s
+  [agnn s42] ep   50 loss 10934.9613 val tau20 -inf (best -inf @ 10) 16s
+  [agnn s42] ep   60 loss 10934.9538 val tau20 -inf (best -inf @ 10) 17s
+  [agnn s42] ep   70 loss 10934.9516 val tau20 -inf (best -inf @ 10) 19s
+  [agnn s42] ep   80 loss 10934.9494 val tau20 -inf (best -inf @ 10) 20s
+  [agnn s42] ep   90 loss 10934.9468 val tau20 -inf (best -inf @ 10) 21s
+  [agnn s42] ep  100 loss 10934.9440 val tau20 -inf (best -inf @ 10) 22s
+  [agnn s42] ep  110 loss 10934.9407 val tau20 -inf (best -inf @ 10) 24s
+  [agnn s42] ep  120 loss 10934.9371 val tau20 -inf (best -inf @ 10) 25s
+  [agnn s42] ep  130 loss 10934.9331 val tau20 -inf (best -inf @ 10) 26s
+  [agnn s42] ep  140 loss 10934.9057 val tau20 -inf (best -inf @ 10) 27s
+  [agnn s42] ep  150 loss 10934.8518 val tau20 -inf (best -inf @ 10) 28s
+  [agnn s42] ep  160 loss 10934.8038 val tau20 -inf (best -inf @ 10) 30s
+  [agnn s42] ep  170 loss 10934.7638 val tau20 -inf (best -inf @ 10) 31s
+  [agnn s42] ep  180 loss 10934.7363 val tau20 -inf (best -inf @ 10) 33s
+  [agnn s42] ep  190 loss 10934.7133 val tau20 -inf (best -inf @ 10) 34s
+  [agnn s42] ep  200 loss 10934.6965 val tau20 -inf (best -inf @ 10) 35s
+  [agnn s42] ep  210 loss 10934.6792 val tau20 -inf (best -inf @ 10) 36s
+  [agnn s42] ep  220 loss 10934.6700 val tau20 -inf (best -inf @ 10) 37s
+  [agnn s42] ep  230 loss 10934.6646 val tau20 -inf (best -inf @ 10) 38s
+  [agnn s42] ep  240 loss 10934.6787 val tau20 -inf (best -inf @ 10) 40s
+  [agnn s42] ep  250 loss 10934.6488 val tau20 -inf (best -inf @ 10) 41s
+  [agnn s42] ep  260 loss 10934.6422 val tau20 -inf (best -inf @ 10) 42s
+  [agnn s42] ep  270 loss 10934.6452 val tau20 -inf (best -inf @ 10) 43s
+  [agnn s42] ep  280 loss 10934.6668 val tau20 -inf (best -inf @ 10) 45s
+  [agnn s42] ep  290 loss 10934.6549 val tau20 -inf (best -inf @ 10) 46s
+  [agnn s42] ep  300 loss 10934.6522 val tau20 -inf (best -inf @ 10) 47s
+  [agnn s42] ep  310 loss 10934.6384 val tau20 -inf (best -inf @ 10) 48s
+  [agnn s43] ep   10 loss 21109.9866 val tau20 -inf (best -inf @ 10) 1s
+  [agnn s43] ep   20 loss 11151.6034 val tau20 -inf (best -inf @ 10) 2s
+  [agnn s43] ep   30 loss 11106.6263 val tau20 -inf (best -inf @ 10) 3s
+  [agnn s43] ep   40 loss 11077.3042 val tau20 -inf (best -inf @ 10) 4s
+  [agnn s43] ep   50 loss 11045.1721 val tau20 -inf (best -inf @ 10) 5s
+  [agnn s43] ep   60 loss 11004.9477 val tau20 -inf (best -inf @ 10) 6s
+  [agnn s43] ep   70 loss 10961.5802 val tau20 -inf (best -inf @ 10) 7s
+  [agnn s43] ep   80 loss 10931.4217 val tau20 -inf (best -inf @ 10) 7s
+  [agnn s43] ep   90 loss 10927.2141 val tau20 -inf (best -inf @ 10) 8s
+  [agnn s43] ep  100 loss 10934.8001 val tau20 -inf (best -inf @ 10) 10s
+  [agnn s43] ep  110 loss 10931.1111 val tau20 -inf (best -inf @ 10) 10s
+  [agnn s43] ep  120 loss 10930.3483 val tau20 -inf (best -inf @ 10) 11s
+  [agnn s43] ep  130 loss 10929.8798 val tau20 -inf (best -inf @ 10) 12s
+  [agnn s43] ep  140 loss 10929.6266 val tau20 -inf (best -inf @ 10) 13s
+  [agnn s43] ep  150 loss 10929.4285 val tau20 -inf (best -inf @ 10) 14s
+  [agnn s43] ep  160 loss 10929.2188 val tau20 -inf (best -inf @ 10) 15s
+  [agnn s43] ep  170 loss 10928.9952 val tau20 -inf (best -inf @ 10) 16s
+  [agnn s43] ep  180 loss 10928.7499 val tau20 -inf (best -inf @ 10) 17s
+  [agnn s43] ep  190 loss 10928.5146 val tau20 -inf (best -inf @ 10) 18s
+  [agnn s43] ep  200 loss 10928.2629 val tau20 -inf (best -inf @ 10) 19s
+  [agnn s43] ep  210 loss 10928.0129 val tau20 -inf (best -inf @ 10) 20s
+  [agnn s43] ep  220 loss 10927.7651 val tau20 -inf (best -inf @ 10) 21s
+  [agnn s43] ep  230 loss 10927.5177 val tau20 -inf (best -inf @ 10) 21s
+  [agnn s43] ep  240 loss 10927.2820 val tau20 -inf (best -inf @ 10) 23s
+  [agnn s43] ep  250 loss 10927.0087 val tau20 -inf (best -inf @ 10) 24s
+  [agnn s43] ep  260 loss 10926.1356 val tau20 -inf (best -inf @ 10) 25s
+  [agnn s43] ep  270 loss 10932.3164 val tau20 -inf (best -inf @ 10) 26s
+  [agnn s43] ep  280 loss 10932.2344 val tau20 -inf (best -inf @ 10) 27s
+  [agnn s43] ep  290 loss 10932.2045 val tau20 -inf (best -inf @ 10) 28s
+  [agnn s43] ep  300 loss 10932.1861 val tau20 -inf (best -inf @ 10) 29s
+  [agnn s43] ep  310 loss 10932.1676 val tau20 -inf (best -inf @ 10) 30s
+  [agnn s44] ep   10 loss 10935.7207 val tau20 -inf (best -inf @ 10) 1s
+  [agnn s44] ep   20 loss 10935.7207 val tau20 -inf (best -inf @ 10) 2s
+  [agnn s44] ep   30 loss 10935.7207 val tau20 -inf (best -inf @ 10) 3s
+  [agnn s44] ep   40 loss 10935.7207 val tau20 -inf (best -inf @ 10) 4s
+  [agnn s44] ep   50 loss 10935.7207 val tau20 -inf (best -inf @ 10) 5s
+  [agnn s44] ep   60 loss 10935.7207 val tau20 -inf (best -inf @ 10) 6s
+  [agnn s44] ep   70 loss 10935.7207 val tau20 -inf (best -inf @ 10) 7s
+  [agnn s44] ep   80 loss 10935.7207 val tau20 -inf (best -inf @ 10) 8s
+  [agnn s44] ep   90 loss 10935.7207 val tau20 -inf (best -inf @ 10) 9s
+  [agnn s44] ep  100 loss 10935.7207 val tau20 -inf (best -inf @ 10) 10s
+  [agnn s44] ep  110 loss 10935.7207 val tau20 -inf (best -inf @ 10) 11s
+  [agnn s44] ep  120 loss 10935.7207 val tau20 -inf (best -inf @ 10) 12s
+  [agnn s44] ep  130 loss 10935.7207 val tau20 -inf (best -inf @ 10) 13s
+  [agnn s44] ep  140 loss 10935.7207 val tau20 -inf (best -inf @ 10) 14s
+  [agnn s44] ep  150 loss 10935.7207 val tau20 -inf (best -inf @ 10) 15s
+  [agnn s44] ep  160 loss 10935.7207 val tau20 -inf (best -inf @ 10) 16s
+  [agnn s44] ep  170 loss 10935.7207 val tau20 -inf (best -inf @ 10) 17s
+  [agnn s44] ep  180 loss 10935.7207 val tau20 -inf (best -inf @ 10) 19s
+  [agnn s44] ep  190 loss 10935.7207 val tau20 -inf (best -inf @ 10) 20s
+  [agnn s44] ep  200 loss 10935.7207 val tau20 -inf (best -inf @ 10) 21s
+  [agnn s44] ep  210 loss 10935.7207 val tau20 -inf (best -inf @ 10) 23s
+  [agnn s44] ep  220 loss 10935.7207 val tau20 -inf (best -inf @ 10) 24s
+  [agnn s44] ep  230 loss 10935.7207 val tau20 -inf (best -inf @ 10) 25s
+  [agnn s44] ep  240 loss 10935.7207 val tau20 -inf (best -inf @ 10) 27s
+  [agnn s44] ep  250 loss 10935.7207 val tau20 -inf (best -inf @ 10) 28s
+  [agnn s44] ep  260 loss 10935.7207 val tau20 -inf (best -inf @ 10) 30s
+  [agnn s44] ep  270 loss 10935.7207 val tau20 -inf (best -inf @ 10) 31s
+  [agnn s44] ep  280 loss 10935.7207 val tau20 -inf (best -inf @ 10) 33s
+  [agnn s44] ep  290 loss 10935.7207 val tau20 -inf (best -inf @ 10) 34s
+  [agnn s44] ep  300 loss 10935.7207 val tau20 -inf (best -inf @ 10) 35s
+  [agnn s44] ep  310 loss 10935.7207 val tau20 -inf (best -inf @ 10) 37s
+  evaluated carrib.txt
+  evaluated synthetic_sf_1100.txt
+  evaluated synthetic_sf_2100.txt
+  evaluated cargoshipsBB.txt
+  evaluated karate.txt
+  evaluated synthetic_test_sf_1000.txt
+  evaluated synthetic_test_sf_1300.txt
+  evaluated synthetic_test_sf_1750.txt
+  evaluated synthetic_test_sf_2000.txt
+  evaluated synthetic_test_sf_220.txt
+  evaluated synthetic_test_sf_2250.txt
+  evaluated synthetic_test_sf_2450.txt
+  evaluated synthetic_test_sf_250.txt
+  evaluated synthetic_test_sf_2750.txt
+  evaluated synthetic_test_sf_2950.txt
+  evaluated synthetic_test_sf_450.txt
+  evaluated synthetic_test_sf_500.txt
+  evaluated synthetic_test_sf_5000.txt
+  evaluated synthetic_test_sf_750.txt
+  evaluated synthetic_test_sf_950.txt
+                      method  test_tau20_ref  test_overlap20_ref  test_tau20  test_overlap20  val_tau20  time_to_rank_s  train_time_s_3seeds  ours_wins_tau20_ref  ours_losses_tau20_ref  wilcoxon_p_tau20_ref  wilcoxon_p_tau20
+0          Ours (Hybrid G-L)        0.906463            0.951941    0.790774        0.880090   0.794147        2.693539          2098.319211                  NaN                    NaN                   NaN               NaN
+1      RCNN (Yu et al. 2020)        0.496005            0.643693    0.482733        0.617258   0.411167        1.348097          1300.281243                 17.0                    0.0              0.000015          0.000015
+2  InfGCN (Zhao et al. 2020)        0.507247            0.736270    0.514704        0.706037   0.375164       11.342730            35.339018                 17.0                    0.0              0.000015          0.000438
+3   CGNN (Zhang et al. 2022)        0.541577            0.671891    0.530377        0.653184   0.397597        0.761331           727.227026                 17.0                    0.0              0.000015          0.000438
+4   LCNN (Ahmad et al. 2024)        0.590804            0.718384    0.547022        0.693968   0.413089        4.223081          1448.247348                 17.0                    0.0              0.000015          0.000015
+5   AGNN (Xiong et al. 2024)        0.457827            0.338422    0.469915        0.328688        NaN        9.787150           114.909019                  9.0                    0.0                   NaN               NaN
+unweighted exit 0

@@ -1,0 +1,142 @@
+
+=== RCNN (Yu et al. 2020)
+  [rcnn s42] ep    5 loss 0.0068 val tau20 0.1799 (best 0.1799 @ 5) 35s
+  [rcnn s42] ep   10 loss 0.0045 val tau20 0.2843 (best 0.2843 @ 10) 66s
+  [rcnn s42] ep   15 loss 0.0042 val tau20 0.3723 (best 0.3723 @ 15) 97s
+  [rcnn s42] ep   20 loss 0.0038 val tau20 0.3494 (best 0.3723 @ 15) 129s
+  [rcnn s42] ep   25 loss 0.0034 val tau20 0.2519 (best 0.3723 @ 15) 161s
+  [rcnn s42] ep   30 loss 0.0033 val tau20 0.3467 (best 0.3723 @ 15) 194s
+  [rcnn s42] ep   35 loss 0.0031 val tau20 0.2932 (best 0.3723 @ 15) 228s
+  [rcnn s42] ep   40 loss 0.0030 val tau20 0.2749 (best 0.3723 @ 15) 260s
+  [rcnn s42] ep   45 loss 0.0029 val tau20 0.2952 (best 0.3723 @ 15) 293s
+  [rcnn s42] ep   50 loss 0.0029 val tau20 0.1987 (best 0.3723 @ 15) 325s
+  [rcnn s42] ep   55 loss 0.0027 val tau20 0.2753 (best 0.3723 @ 15) 357s
+  [rcnn s42] ep   60 loss 0.0026 val tau20 0.2809 (best 0.3723 @ 15) 388s
+  [rcnn s42] ep   65 loss 0.0026 val tau20 0.2514 (best 0.3723 @ 15) 420s
+  [rcnn s43] ep    5 loss 0.0068 val tau20 0.1749 (best 0.1749 @ 5) 31s
+  [rcnn s43] ep   10 loss 0.0046 val tau20 0.3604 (best 0.3604 @ 10) 62s
+  [rcnn s43] ep   15 loss 0.0044 val tau20 0.3429 (best 0.3604 @ 10) 93s
+  [rcnn s43] ep   20 loss 0.0040 val tau20 0.3154 (best 0.3604 @ 10) 125s
+  [rcnn s43] ep   25 loss 0.0036 val tau20 0.2591 (best 0.3604 @ 10) 158s
+  [rcnn s43] ep   30 loss 0.0035 val tau20 0.3044 (best 0.3604 @ 10) 195s
+  [rcnn s43] ep   35 loss 0.0033 val tau20 0.2494 (best 0.3604 @ 10) 228s
+  [rcnn s43] ep   40 loss 0.0032 val tau20 0.2842 (best 0.3604 @ 10) 260s
+  [rcnn s43] ep   45 loss 0.0031 val tau20 0.2760 (best 0.3604 @ 10) 293s
+  [rcnn s43] ep   50 loss 0.0030 val tau20 0.2431 (best 0.3604 @ 10) 326s
+  [rcnn s43] ep   55 loss 0.0029 val tau20 0.2457 (best 0.3604 @ 10) 359s
+  [rcnn s43] ep   60 loss 0.0028 val tau20 0.2604 (best 0.3604 @ 10) 393s
+  [rcnn s44] ep    5 loss 0.0063 val tau20 0.1005 (best 0.1005 @ 5) 31s
+  [rcnn s44] ep   10 loss 0.0046 val tau20 0.2726 (best 0.2726 @ 10) 64s
+  [rcnn s44] ep   15 loss 0.0044 val tau20 0.3712 (best 0.3712 @ 15) 98s
+  [rcnn s44] ep   20 loss 0.0039 val tau20 0.3259 (best 0.3712 @ 15) 136s
+  [rcnn s44] ep   25 loss 0.0035 val tau20 0.3335 (best 0.3712 @ 15) 173s
+  [rcnn s44] ep   30 loss 0.0033 val tau20 0.3344 (best 0.3712 @ 15) 211s
+  [rcnn s44] ep   35 loss 0.0031 val tau20 0.2924 (best 0.3712 @ 15) 253s
+  [rcnn s44] ep   40 loss 0.0031 val tau20 0.2886 (best 0.3712 @ 15) 294s
+  [rcnn s44] ep   45 loss 0.0030 val tau20 0.2848 (best 0.3712 @ 15) 336s
+  [rcnn s44] ep   50 loss 0.0029 val tau20 0.2649 (best 0.3712 @ 15) 380s
+  [rcnn s44] ep   55 loss 0.0028 val tau20 0.3106 (best 0.3712 @ 15) 418s
+  [rcnn s44] ep   60 loss 0.0027 val tau20 0.2875 (best 0.3712 @ 15) 453s
+  [rcnn s44] ep   65 loss 0.0026 val tau20 0.2964 (best 0.3712 @ 15) 488s
+
+=== InfGCN (Zhao et al. 2020)
+  [infgcn s42] ep    2 loss 0.6809 val tau20 0.0501 (best 0.0501 @ 2) 1s
+  [infgcn s42] ep    4 loss 0.6214 val tau20 0.1970 (best 0.1970 @ 4) 1s
+  [infgcn s42] ep    6 loss 0.5482 val tau20 0.2543 (best 0.2543 @ 6) 2s
+  [infgcn s42] ep    8 loss 0.4666 val tau20 0.2956 (best 0.2956 @ 8) 3s
+  [infgcn s42] ep   10 loss 0.4136 val tau20 0.3244 (best 0.3244 @ 10) 3s
+  [infgcn s42] ep   12 loss 0.3802 val tau20 0.3456 (best 0.3456 @ 12) 4s
+  [infgcn s42] ep   14 loss 0.3572 val tau20 0.3555 (best 0.3555 @ 14) 4s
+  [infgcn s42] ep   16 loss 0.3502 val tau20 0.3590 (best 0.3590 @ 16) 5s
+  [infgcn s42] ep   18 loss 0.3354 val tau20 0.3635 (best 0.3635 @ 18) 5s
+  [infgcn s42] ep   20 loss 0.3357 val tau20 0.3639 (best 0.3639 @ 20) 6s
+  [infgcn s42] ep   22 loss 0.3300 val tau20 0.3664 (best 0.3664 @ 22) 6s
+  [infgcn s42] ep   24 loss 0.3279 val tau20 0.3630 (best 0.3664 @ 22) 7s
+  [infgcn s42] ep   26 loss 0.3209 val tau20 0.3611 (best 0.3664 @ 22) 8s
+  [infgcn s42] ep   28 loss 0.3156 val tau20 0.3609 (best 0.3664 @ 22) 8s
+  [infgcn s42] ep   30 loss 0.3191 val tau20 0.3593 (best 0.3664 @ 22) 9s
+  [infgcn s42] ep   32 loss 0.3160 val tau20 0.3584 (best 0.3664 @ 22) 9s
+  [infgcn s42] ep   34 loss 0.3157 val tau20 0.3569 (best 0.3664 @ 22) 10s
+  [infgcn s42] ep   36 loss 0.3159 val tau20 0.3565 (best 0.3664 @ 22) 11s
+  [infgcn s42] ep   38 loss 0.3085 val tau20 0.3544 (best 0.3664 @ 22) 11s
+  [infgcn s42] ep   40 loss 0.3041 val tau20 0.3535 (best 0.3664 @ 22) 12s
+  [infgcn s42] ep   42 loss 0.3094 val tau20 0.3531 (best 0.3664 @ 22) 12s
+  [infgcn s43] ep    2 loss 0.6814 val tau20 0.3738 (best 0.3738 @ 2) 1s
+  [infgcn s43] ep    4 loss 0.5825 val tau20 0.3553 (best 0.3738 @ 2) 1s
+  [infgcn s43] ep    6 loss 0.4905 val tau20 0.3409 (best 0.3738 @ 2) 2s
+  [infgcn s43] ep    8 loss 0.4219 val tau20 0.3474 (best 0.3738 @ 2) 2s
+  [infgcn s43] ep   10 loss 0.3878 val tau20 0.3591 (best 0.3738 @ 2) 3s
+  [infgcn s43] ep   12 loss 0.3666 val tau20 0.3682 (best 0.3738 @ 2) 4s
+  [infgcn s43] ep   14 loss 0.3451 val tau20 0.3752 (best 0.3752 @ 14) 4s
+  [infgcn s43] ep   16 loss 0.3348 val tau20 0.3793 (best 0.3793 @ 16) 5s
+  [infgcn s43] ep   18 loss 0.3279 val tau20 0.3807 (best 0.3807 @ 18) 5s
+  [infgcn s43] ep   20 loss 0.3224 val tau20 0.3795 (best 0.3807 @ 18) 6s
+  [infgcn s43] ep   22 loss 0.3220 val tau20 0.3777 (best 0.3807 @ 18) 6s
+  [infgcn s43] ep   24 loss 0.3142 val tau20 0.3766 (best 0.3807 @ 18) 7s
+  [infgcn s43] ep   26 loss 0.3112 val tau20 0.3752 (best 0.3807 @ 18) 7s
+  [infgcn s43] ep   28 loss 0.3072 val tau20 0.3749 (best 0.3807 @ 18) 8s
+  [infgcn s43] ep   30 loss 0.3094 val tau20 0.3734 (best 0.3807 @ 18) 9s
+  [infgcn s43] ep   32 loss 0.3035 val tau20 0.3717 (best 0.3807 @ 18) 9s
+  [infgcn s43] ep   34 loss 0.3079 val tau20 0.3708 (best 0.3807 @ 18) 10s
+  [infgcn s43] ep   36 loss 0.2969 val tau20 0.3694 (best 0.3807 @ 18) 10s
+  [infgcn s43] ep   38 loss 0.3025 val tau20 0.3687 (best 0.3807 @ 18) 11s
+  [infgcn s44] ep    2 loss 0.7403 val tau20 -0.0112 (best -0.0112 @ 2) 1s
+  [infgcn s44] ep    4 loss 0.6649 val tau20 0.0957 (best 0.0957 @ 4) 1s
+  [infgcn s44] ep    6 loss 0.5729 val tau20 0.1663 (best 0.1663 @ 6) 2s
+  [infgcn s44] ep    8 loss 0.4866 val tau20 0.2243 (best 0.2243 @ 8) 2s
+  [infgcn s44] ep   10 loss 0.4251 val tau20 0.2901 (best 0.2901 @ 10) 3s
+  [infgcn s44] ep   12 loss 0.3857 val tau20 0.3312 (best 0.3312 @ 12) 3s
+  [infgcn s44] ep   14 loss 0.3627 val tau20 0.3525 (best 0.3525 @ 14) 4s
+  [infgcn s44] ep   16 loss 0.3456 val tau20 0.3648 (best 0.3648 @ 16) 4s
+  [infgcn s44] ep   18 loss 0.3337 val tau20 0.3656 (best 0.3656 @ 18) 5s
+  [infgcn s44] ep   20 loss 0.3252 val tau20 0.3675 (best 0.3675 @ 20) 6s
+  [infgcn s44] ep   22 loss 0.3220 val tau20 0.3677 (best 0.3677 @ 22) 6s
+  [infgcn s44] ep   24 loss 0.3180 val tau20 0.3685 (best 0.3685 @ 24) 7s
+  [infgcn s44] ep   26 loss 0.3212 val tau20 0.3682 (best 0.3685 @ 24) 7s
+  [infgcn s44] ep   28 loss 0.3178 val tau20 0.3668 (best 0.3685 @ 24) 8s
+  [infgcn s44] ep   30 loss 0.3119 val tau20 0.3664 (best 0.3685 @ 24) 8s
+  [infgcn s44] ep   32 loss 0.3104 val tau20 0.3657 (best 0.3685 @ 24) 9s
+  [infgcn s44] ep   34 loss 0.3094 val tau20 0.3650 (best 0.3685 @ 24) 9s
+  [infgcn s44] ep   36 loss 0.3033 val tau20 0.3644 (best 0.3685 @ 24) 10s
+  [infgcn s44] ep   38 loss 0.3083 val tau20 0.3628 (best 0.3685 @ 24) 10s
+  [infgcn s44] ep   40 loss 0.3077 val tau20 0.3620 (best 0.3685 @ 24) 11s
+  [infgcn s44] ep   42 loss 0.3012 val tau20 0.3611 (best 0.3685 @ 24) 11s
+  [infgcn s44] ep   44 loss 0.2995 val tau20 0.3599 (best 0.3685 @ 24) 12s
+
+=== CGNN (Zhang et al. 2022)
+E:\Honors Project\Implementation Codes\Third_Phase\weighted_model_hybrid_global_local\review edits\03_ml_baselines\published_models.py:163: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\aten\src\ATen\Context.cpp:855.)
+  return torch.sparse_coo_tensor(np.vstack([M.row, M.col]), M.data.astype(np.float32), M.shape).coalesce()
+E:\Honors Project\Implementation Codes\Third_Phase\weighted_model_hybrid_global_local\review edits\03_ml_baselines\run_published_baselines.py:74: RuntimeWarning: Mean of empty slice
+  return float(np.nanmean([cr.tau20(predict_fn(f), labels(f)) for f in VAL]))
+  [cgnn s42] ep    5 loss 0.2651 val tau20 nan (best -inf @ 0) 11s
+  [cgnn s42] ep   10 loss 0.2198 val tau20 nan (best -inf @ 0) 25s
+  [cgnn s42] ep   15 loss 0.2007 val tau20 nan (best -inf @ 0) 39s
+  [cgnn s42] ep   20 loss 0.1912 val tau20 nan (best -inf @ 0) 53s
+  [cgnn s42] ep   25 loss 0.1858 val tau20 nan (best -inf @ 0) 69s
+  [cgnn s42] ep   30 loss 0.1824 val tau20 nan (best -inf @ 0) 85s
+  [cgnn s42] ep   35 loss 0.1801 val tau20 nan (best -inf @ 0) 102s
+  [cgnn s42] ep   40 loss 0.1785 val tau20 nan (best -inf @ 0) 119s
+  [cgnn s42] ep   45 loss 0.1773 val tau20 nan (best -inf @ 0) 136s
+  [cgnn s42] ep   50 loss 0.1764 val tau20 nan (best -inf @ 0) 153s
+Traceback (most recent call last):
+  File "E:\Honors Project\Implementation Codes\Third_Phase\weighted_model_hybrid_global_local\review edits\03_ml_baselines\run_published_baselines.py", line 399, in <module>
+    main()
+    ~~~~^^
+  File "E:\Honors Project\Implementation Codes\Third_Phase\weighted_model_hybrid_global_local\review edits\03_ml_baselines\run_published_baselines.py", line 340, in main
+    runs, predict = fn()
+                    ~~^^
+  File "E:\Honors Project\Implementation Codes\Third_Phase\weighted_model_hybrid_global_local\review edits\03_ml_baselines\run_published_baselines.py", line 166, in cgnn_method
+    return [tr.run(s, *_mk(s, lambda: pm.CGNN(), lambda p: torch.optim.Adam(p, lr=0.01)), epoch, predict)
+            ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\Honors Project\Implementation Codes\Third_Phase\weighted_model_hybrid_global_local\review edits\03_ml_baselines\run_published_baselines.py", line 110, in run
+    model.load_state_dict(torch.load(path))
+                          ~~~~~~~~~~^^^^^^
+  File "C:\Users\ALBIN JOHN\AppData\Roaming\Python\Python313\site-packages\torch\serialization.py", line 1565, in load
+    with _open_file_like(f, "rb") as opened_file:
+         ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ALBIN JOHN\AppData\Roaming\Python\Python313\site-packages\torch\serialization.py", line 795, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+  File "C:\Users\ALBIN JOHN\AppData\Roaming\Python\Python313\site-packages\torch\serialization.py", line 776, in __init__
+    super().__init__(open(name, mode))  # noqa: SIM115
+                     ~~~~^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'E:\\Honors Project\\Implementation Codes\\Third_Phase\\weighted_model_hybrid_global_local\\review edits\\03_ml_baselines\\checkpoints_published\\cgnn_seed42.pth'

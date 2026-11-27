@@ -1,0 +1,42 @@
+
+=== RCNN - weighted (Yu et al. 2020)
+  [rcnn s42] ep    5 loss 0.1241 val tau20 0.0194 (best 0.0194 @ 5) 49s
+  [rcnn s42] ep   10 loss 0.0050 val tau20 0.5653 (best 0.5653 @ 10) 101s
+  [rcnn s42] ep   15 loss 0.0041 val tau20 0.5928 (best 0.5928 @ 15) 155s
+  [rcnn s42] ep   20 loss 0.0052 val tau20 0.3491 (best 0.5928 @ 15) 205s
+  [rcnn s42] ep   25 loss 0.0066 val tau20 0.3616 (best 0.5928 @ 15) 254s
+  [rcnn s42] ep   30 loss 0.0041 val tau20 0.4649 (best 0.5928 @ 15) 309s
+  [rcnn s42] ep   35 loss 0.0036 val tau20 0.3616 (best 0.5928 @ 15) 367s
+  [rcnn s42] ep   40 loss 0.0054 val tau20 0.3721 (best 0.5928 @ 15) 425s
+  [rcnn s42] ep   45 loss 0.0033 val tau20 0.4086 (best 0.5928 @ 15) 481s
+  [rcnn s42] ep   50 loss 0.0033 val tau20 0.3102 (best 0.5928 @ 15) 545s
+  [rcnn s42] ep   55 loss 0.0032 val tau20 0.3965 (best 0.5928 @ 15) 607s
+  [rcnn s42] ep   60 loss 0.0030 val tau20 0.3442 (best 0.5928 @ 15) 665s
+  [rcnn s42] ep   65 loss 0.0028 val tau20 0.3569 (best 0.5928 @ 15) 719s
+  [rcnn s43] ep    5 loss 0.0093 val tau20 -0.0874 (best -0.0874 @ 5) 55s
+  [rcnn s43] ep   10 loss 0.0088 val tau20 0.5078 (best 0.5078 @ 10) 110s
+  [rcnn s43] ep   15 loss 0.0068 val tau20 0.4050 (best 0.5078 @ 10) 164s
+  [rcnn s43] ep   20 loss 0.0048 val tau20 0.2571 (best 0.5078 @ 10) 219s
+  [rcnn s43] ep   25 loss 0.0044 val tau20 0.3695 (best 0.5078 @ 10) 275s
+  [rcnn s43] ep   30 loss 0.0038 val tau20 0.4008 (best 0.5078 @ 10) 333s
+  [rcnn s43] ep   35 loss 0.0036 val tau20 0.4050 (best 0.5078 @ 10) 388s
+  [rcnn s43] ep   40 loss 0.0034 val tau20 0.3561 (best 0.5078 @ 10) 446s
+  [rcnn s43] ep   45 loss 0.0032 val tau20 0.3710 (best 0.5078 @ 10) 500s
+  [rcnn s43] ep   50 loss 0.0030 val tau20 0.3728 (best 0.5078 @ 10) 558s
+  [rcnn s43] ep   55 loss 0.0029 val tau20 0.3924 (best 0.5078 @ 10) 612s
+  [rcnn s43] ep   60 loss 0.0028 val tau20 0.3722 (best 0.5078 @ 10) 682s
+  [rcnn s44] ep    5 loss 0.0063 val tau20 0.5467 (best 0.5467 @ 5) 53s
+  [rcnn s44] ep   10 loss 0.0047 val tau20 0.2418 (best 0.5467 @ 5) 108s
+  [rcnn s44] ep   15 loss 0.0050 val tau20 0.4172 (best 0.5467 @ 5) 157s
+  [rcnn s44] ep   20 loss 0.0042 val tau20 0.3861 (best 0.5467 @ 5) 222s
+  [rcnn s44] ep   25 loss 0.0039 val tau20 0.4004 (best 0.5467 @ 5) 289s
+  [rcnn s44] ep   30 loss 0.0036 val tau20 0.4210 (best 0.5467 @ 5) 358s
+  [rcnn s44] ep   35 loss 0.0033 val tau20 0.3470 (best 0.5467 @ 5) 424s
+  [rcnn s44] ep   40 loss 0.0032 val tau20 0.4573 (best 0.5467 @ 5) 488s
+  [rcnn s44] ep   45 loss 0.0030 val tau20 0.3941 (best 0.5467 @ 5) 544s
+  [rcnn s44] ep   50 loss 0.0031 val tau20 0.4682 (best 0.5467 @ 5) 599s
+  [rcnn s44] ep   55 loss 0.0028 val tau20 0.4005 (best 0.5467 @ 5) 656s
+
+=== InfGCN - weighted (Zhao et al. 2020)
+  [infgcn s42] ep    2 loss 0.6750 val tau20 0.2637 (best 0.2637 @ 2) 1s
+  [infgcn s42] ep    4 loss 0.5934 val tau20 0.4743 (best 0.4743 @ 4) 2s

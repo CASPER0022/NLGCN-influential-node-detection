@@ -1,0 +1,7 @@
+{
+  "RCNN - weighted (Yu et al. 2020)": 2057.130316299852,
+  "InfGCN - weighted (Zhao et al. 2020)": 534.9816866000183,
+  "CGNN - weighted (Zhang et al. 2022)": 101.1112040001899,
+  "LCNN - weighted (Ahmad et al. 2024)": 1620.6425177000929,
+  "AGNN - weighted (Xiong et al. 2024)": 31.2510758000426
+}

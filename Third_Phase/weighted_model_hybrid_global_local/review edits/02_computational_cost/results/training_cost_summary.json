@@ -1,0 +1,13 @@
+{
+  "n_training_graphs": 24,
+  "n_training_nodes": 37560,
+  "labels_original_simulator_s": 379.48179800583745,
+  "labels_live_edge_s": 68.98536249063909,
+  "features_s": 47.00881880009547,
+  "training_2_epochs_1_seed_s": 23.314657900016755,
+  "training_60_epochs_3_seeds_s_extrapolated": 2098.319211001508,
+  "cpu_threads_for_training": 12,
+  "note": "labels/features single core; training uses all cores (as in the paper).",
+  "one_time_total_s_live_edge_labels": 2214.3133922922425,
+  "one_time_total_s_original_labels": 2524.809827807441
+}

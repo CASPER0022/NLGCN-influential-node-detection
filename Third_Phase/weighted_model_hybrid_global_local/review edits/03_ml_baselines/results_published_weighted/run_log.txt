@@ -1,0 +1,347 @@
+
+=== RCNN - weighted (Yu et al. 2020)
+
+=== InfGCN - weighted (Zhao et al. 2020)
+
+=== CGNN - weighted (Zhang et al. 2022)
+E:\Honors Project\Implementation Codes\Third_Phase\weighted_model_hybrid_global_local\review edits\03_ml_baselines\published_models.py:163: UserWarning: Sparse invariant checks are implicitly disabled. Memory errors (e.g. SEGFAULT) will occur when operating on a sparse tensor which violates the invariants, but checks incur performance overhead. To silence this warning, explicitly opt in or out. See `torch.sparse.check_sparse_tensor_invariants.__doc__` for guidance.  (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\Context.cpp:767.)
+  return torch.sparse_coo_tensor(np.vstack([M.row, M.col]), M.data.astype(np.float32), M.shape).coalesce()
+
+=== LCNN - weighted (Ahmad et al. 2024)
+
+=== AGNN - weighted (Xiong et al. 2024)
+  [agnn s42] ep    1 loss 9919576.3820 val tau20 0.7614 (best 0.7614 @ 1) 1s
+  [agnn s42] ep    2 loss 5456780.5859 val tau20 0.7042 (best 0.7614 @ 1) 1s
+E:\Honors Project\Implementation Codes\Third_Phase\weighted_model_hybrid_global_local\review edits\03_ml_baselines\run_published_baselines.py:81: RuntimeWarning: Mean of empty slice
+  return float(np.nanmean([cr.tau20(predict_fn(f), labels(f)) for f in VAL]))
+  [agnn s42] ep    3 loss 2138382.4643 val tau20 -inf (best 0.7614 @ 1) 1s
+  [agnn s42] ep    4 loss 527988.6993 val tau20 -inf (best 0.7614 @ 1) 1s
+  [agnn s42] ep    5 loss 257937.6097 val tau20 -inf (best 0.7614 @ 1) 1s
+  [agnn s42] ep    6 loss 113991.3046 val tau20 -inf (best 0.7614 @ 1) 1s
+  [agnn s42] ep    7 loss 10979.3221 val tau20 -inf (best 0.7614 @ 1) 2s
+  [agnn s42] ep    8 loss 10971.3635 val tau20 -inf (best 0.7614 @ 1) 2s
+  [agnn s42] ep    9 loss 10969.2093 val tau20 -inf (best 0.7614 @ 1) 2s
+  [agnn s42] ep   10 loss 10966.9720 val tau20 -inf (best 0.7614 @ 1) 2s
+  [agnn s42] ep   11 loss 10965.5342 val tau20 -inf (best 0.7614 @ 1) 2s
+  [agnn s42] ep   12 loss 10963.2911 val tau20 -inf (best 0.7614 @ 1) 2s
+  [agnn s42] ep   13 loss 10960.9166 val tau20 -inf (best 0.7614 @ 1) 2s
+  [agnn s42] ep   14 loss 10958.8290 val tau20 -inf (best 0.7614 @ 1) 2s
+  [agnn s42] ep   15 loss 10957.6577 val tau20 -inf (best 0.7614 @ 1) 2s
+  [agnn s42] ep   16 loss 10954.1658 val tau20 -inf (best 0.7614 @ 1) 3s
+  [agnn s42] ep   17 loss 10952.1824 val tau20 -inf (best 0.7614 @ 1) 3s
+  [agnn s42] ep   18 loss 10949.1044 val tau20 -inf (best 0.7614 @ 1) 3s
+  [agnn s42] ep   19 loss 10946.6238 val tau20 -inf (best 0.7614 @ 1) 3s
+  [agnn s42] ep   20 loss 10944.4162 val tau20 -inf (best 0.7614 @ 1) 3s
+  [agnn s42] ep   21 loss 10942.7400 val tau20 -inf (best 0.7614 @ 1) 3s
+  [agnn s42] ep   22 loss 10940.4596 val tau20 -inf (best 0.7614 @ 1) 3s
+  [agnn s42] ep   23 loss 10938.8776 val tau20 -inf (best 0.7614 @ 1) 3s
+  [agnn s42] ep   24 loss 10937.7257 val tau20 -inf (best 0.7614 @ 1) 3s
+  [agnn s42] ep   25 loss 10936.7172 val tau20 -inf (best 0.7614 @ 1) 3s
+  [agnn s42] ep   26 loss 10936.1888 val tau20 -inf (best 0.7614 @ 1) 3s
+  [agnn s42] ep   27 loss 10935.4858 val tau20 -inf (best 0.7614 @ 1) 4s
+  [agnn s42] ep   28 loss 10935.1806 val tau20 -inf (best 0.7614 @ 1) 4s
+  [agnn s42] ep   29 loss 10934.9190 val tau20 -inf (best 0.7614 @ 1) 4s
+  [agnn s42] ep   30 loss 10934.6873 val tau20 -inf (best 0.7614 @ 1) 4s
+  [agnn s42] ep   31 loss 10934.5477 val tau20 -inf (best 0.7614 @ 1) 4s
+  [agnn s42] ep   32 loss 10934.4301 val tau20 -inf (best 0.7614 @ 1) 4s
+  [agnn s42] ep   33 loss 10934.3408 val tau20 -inf (best 0.7614 @ 1) 4s
+  [agnn s42] ep   34 loss 10934.2861 val tau20 -inf (best 0.7614 @ 1) 4s
+  [agnn s42] ep   35 loss 10934.2111 val tau20 -inf (best 0.7614 @ 1) 4s
+  [agnn s42] ep   36 loss 10934.1586 val tau20 -inf (best 0.7614 @ 1) 4s
+  [agnn s42] ep   37 loss 10934.1228 val tau20 -inf (best 0.7614 @ 1) 5s
+  [agnn s42] ep   38 loss 10934.0863 val tau20 -inf (best 0.7614 @ 1) 5s
+  [agnn s42] ep   39 loss 10934.0627 val tau20 -inf (best 0.7614 @ 1) 5s
+  [agnn s42] ep   40 loss 10934.0383 val tau20 -inf (best 0.7614 @ 1) 5s
+  [agnn s42] ep   41 loss 10934.0208 val tau20 -inf (best 0.7614 @ 1) 5s
+  [agnn s42] ep   42 loss 10934.0051 val tau20 -inf (best 0.7614 @ 1) 5s
+  [agnn s42] ep   43 loss 10933.9924 val tau20 -inf (best 0.7614 @ 1) 5s
+  [agnn s42] ep   44 loss 10933.9788 val tau20 -inf (best 0.7614 @ 1) 5s
+  [agnn s42] ep   45 loss 10933.9680 val tau20 -inf (best 0.7614 @ 1) 5s
+  [agnn s42] ep   46 loss 10933.9602 val tau20 -inf (best 0.7614 @ 1) 5s
+  [agnn s42] ep   47 loss 10933.9556 val tau20 -inf (best 0.7614 @ 1) 6s
+  [agnn s42] ep   48 loss 10933.9474 val tau20 -inf (best 0.7614 @ 1) 6s
+  [agnn s42] ep   49 loss 10933.9411 val tau20 -inf (best 0.7614 @ 1) 6s
+  [agnn s42] ep   50 loss 10933.9363 val tau20 -inf (best 0.7614 @ 1) 6s
+  [agnn s42] ep   51 loss 10933.9321 val tau20 -inf (best 0.7614 @ 1) 6s
+  [agnn s42] ep   52 loss 10933.9293 val tau20 -inf (best 0.7614 @ 1) 6s
+  [agnn s42] ep   53 loss 10933.9252 val tau20 -inf (best 0.7614 @ 1) 6s
+  [agnn s42] ep   54 loss 10933.9224 val tau20 -inf (best 0.7614 @ 1) 6s
+  [agnn s42] ep   55 loss 10933.9212 val tau20 -inf (best 0.7614 @ 1) 6s
+  [agnn s42] ep   56 loss 10933.9179 val tau20 -inf (best 0.7614 @ 1) 6s
+  [agnn s42] ep   57 loss 10933.9158 val tau20 -inf (best 0.7614 @ 1) 7s
+  [agnn s42] ep   58 loss 10933.9139 val tau20 -inf (best 0.7614 @ 1) 7s
+  [agnn s42] ep   59 loss 10933.9126 val tau20 -inf (best 0.7614 @ 1) 7s
+  [agnn s42] ep   60 loss 10933.9108 val tau20 -inf (best 0.7614 @ 1) 7s
+  [agnn s42] ep   61 loss 10933.9096 val tau20 -inf (best 0.7614 @ 1) 7s
+  [agnn s42] ep   62 loss 10933.9087 val tau20 -inf (best 0.7614 @ 1) 7s
+  [agnn s42] ep   63 loss 10933.9071 val tau20 -inf (best 0.7614 @ 1) 7s
+  [agnn s42] ep   64 loss 10933.9068 val tau20 -inf (best 0.7614 @ 1) 7s
+  [agnn s42] ep   65 loss 10933.9051 val tau20 -inf (best 0.7614 @ 1) 7s
+  [agnn s42] ep   66 loss 10933.9041 val tau20 -inf (best 0.7614 @ 1) 8s
+  [agnn s42] ep   67 loss 10933.9032 val tau20 -inf (best 0.7614 @ 1) 8s
+  [agnn s42] ep   68 loss 10933.9028 val tau20 -inf (best 0.7614 @ 1) 8s
+  [agnn s42] ep   69 loss 10933.9016 val tau20 -inf (best 0.7614 @ 1) 8s
+  [agnn s42] ep   70 loss 10933.9008 val tau20 -inf (best 0.7614 @ 1) 8s
+  [agnn s42] ep   71 loss 10933.9000 val tau20 -inf (best 0.7614 @ 1) 8s
+  [agnn s42] ep   72 loss 10933.8994 val tau20 -inf (best 0.7614 @ 1) 8s
+  [agnn s42] ep   73 loss 10933.8985 val tau20 -inf (best 0.7614 @ 1) 8s
+  [agnn s42] ep   74 loss 10933.8978 val tau20 -inf (best 0.7614 @ 1) 8s
+  [agnn s42] ep   75 loss 10933.8972 val tau20 -inf (best 0.7614 @ 1) 8s
+  [agnn s42] ep   76 loss 10933.8963 val tau20 -inf (best 0.7614 @ 1) 9s
+  [agnn s42] ep   77 loss 10933.8962 val tau20 -inf (best 0.7614 @ 1) 9s
+  [agnn s42] ep   78 loss 10933.8949 val tau20 -inf (best 0.7614 @ 1) 9s
+  [agnn s42] ep   79 loss 10933.8944 val tau20 -inf (best 0.7614 @ 1) 9s
+  [agnn s42] ep   80 loss 10933.8937 val tau20 -inf (best 0.7614 @ 1) 9s
+  [agnn s42] ep   81 loss 10933.8928 val tau20 -inf (best 0.7614 @ 1) 9s
+  [agnn s42] ep   82 loss 10933.8922 val tau20 -inf (best 0.7614 @ 1) 9s
+  [agnn s42] ep   83 loss 10933.8914 val tau20 -inf (best 0.7614 @ 1) 9s
+  [agnn s42] ep   84 loss 10933.8908 val tau20 -inf (best 0.7614 @ 1) 9s
+  [agnn s42] ep   85 loss 10933.8901 val tau20 -inf (best 0.7614 @ 1) 9s
+  [agnn s42] ep   86 loss 10933.8896 val tau20 -inf (best 0.7614 @ 1) 9s
+  [agnn s42] ep   87 loss 10933.8888 val tau20 -inf (best 0.7614 @ 1) 10s
+  [agnn s42] ep   88 loss 10933.8882 val tau20 -inf (best 0.7614 @ 1) 10s
+  [agnn s42] ep   89 loss 10933.8873 val tau20 -inf (best 0.7614 @ 1) 10s
+  [agnn s42] ep   90 loss 10933.8866 val tau20 -inf (best 0.7614 @ 1) 10s
+  [agnn s42] ep   91 loss 10933.8865 val tau20 -inf (best 0.7614 @ 1) 10s
+  [agnn s42] ep   92 loss 10933.8853 val tau20 -inf (best 0.7614 @ 1) 10s
+  [agnn s42] ep   93 loss 10933.8845 val tau20 -inf (best 0.7614 @ 1) 10s
+  [agnn s42] ep   94 loss 10933.8837 val tau20 -inf (best 0.7614 @ 1) 10s
+  [agnn s42] ep   95 loss 10933.8831 val tau20 -inf (best 0.7614 @ 1) 10s
+  [agnn s42] ep   96 loss 10933.8824 val tau20 -inf (best 0.7614 @ 1) 10s
+  [agnn s42] ep   97 loss 10933.8815 val tau20 -inf (best 0.7614 @ 1) 11s
+  [agnn s42] ep   98 loss 10933.8806 val tau20 -inf (best 0.7614 @ 1) 11s
+  [agnn s42] ep   99 loss 10933.8799 val tau20 -inf (best 0.7614 @ 1) 11s
+  [agnn s42] ep  100 loss 10933.8792 val tau20 -inf (best 0.7614 @ 1) 11s
+  [agnn s42] ep  101 loss 10933.8785 val tau20 -inf (best 0.7614 @ 1) 11s
+  [agnn s43] ep    1 loss 14308664.9278 val tau20 -inf (best -inf @ 1) 0s
+  [agnn s43] ep    2 loss 7583728.1379 val tau20 -inf (best -inf @ 1) 0s
+  [agnn s43] ep    3 loss 4430684.9919 val tau20 -inf (best -inf @ 1) 0s
+  [agnn s43] ep    4 loss 2358483.1807 val tau20 -inf (best -inf @ 1) 0s
+  [agnn s43] ep    5 loss 1157747.3728 val tau20 -inf (best -inf @ 1) 1s
+  [agnn s43] ep    6 loss 499174.4464 val tau20 -inf (best -inf @ 1) 1s
+  [agnn s43] ep    7 loss 324035.1770 val tau20 -inf (best -inf @ 1) 1s
+  [agnn s43] ep    8 loss 227931.0504 val tau20 -inf (best -inf @ 1) 1s
+  [agnn s43] ep    9 loss 184278.8045 val tau20 -inf (best -inf @ 1) 1s
+  [agnn s43] ep   10 loss 91528.9618 val tau20 -inf (best -inf @ 1) 1s
+  [agnn s43] ep   11 loss 33696.4228 val tau20 -inf (best -inf @ 1) 1s
+  [agnn s43] ep   12 loss 22724.6877 val tau20 -inf (best -inf @ 1) 1s
+  [agnn s43] ep   13 loss 21467.0629 val tau20 -inf (best -inf @ 1) 1s
+  [agnn s43] ep   14 loss 14828.6473 val tau20 -inf (best -inf @ 1) 2s
+  [agnn s43] ep   15 loss 13587.8608 val tau20 -inf (best -inf @ 1) 2s
+  [agnn s43] ep   16 loss 13343.4024 val tau20 -inf (best -inf @ 1) 2s
+  [agnn s43] ep   17 loss 13158.3823 val tau20 -inf (best -inf @ 1) 2s
+  [agnn s43] ep   18 loss 12954.6263 val tau20 -inf (best -inf @ 1) 2s
+  [agnn s43] ep   19 loss 12786.4667 val tau20 -inf (best -inf @ 1) 2s
+  [agnn s43] ep   20 loss 12549.6361 val tau20 -inf (best -inf @ 1) 2s
+  [agnn s43] ep   21 loss 12373.1700 val tau20 -inf (best -inf @ 1) 2s
+  [agnn s43] ep   22 loss 12126.5476 val tau20 -inf (best -inf @ 1) 2s
+  [agnn s43] ep   23 loss 11892.1067 val tau20 -inf (best -inf @ 1) 3s
+  [agnn s43] ep   24 loss 11730.9391 val tau20 -inf (best -inf @ 1) 3s
+  [agnn s43] ep   25 loss 11625.1592 val tau20 -inf (best -inf @ 1) 3s
+  [agnn s43] ep   26 loss 11434.3665 val tau20 -inf (best -inf @ 1) 3s
+  [agnn s43] ep   27 loss 11351.3240 val tau20 -inf (best -inf @ 1) 3s
+  [agnn s43] ep   28 loss 11264.5024 val tau20 -inf (best -inf @ 1) 3s
+  [agnn s43] ep   29 loss 11231.3975 val tau20 -inf (best -inf @ 1) 3s
+  [agnn s43] ep   30 loss 11192.6797 val tau20 -inf (best -inf @ 1) 3s
+  [agnn s43] ep   31 loss 11164.1037 val tau20 -inf (best -inf @ 1) 3s
+  [agnn s43] ep   32 loss 11142.2514 val tau20 -inf (best -inf @ 1) 3s
+  [agnn s43] ep   33 loss 11124.6481 val tau20 -inf (best -inf @ 1) 3s
+  [agnn s43] ep   34 loss 11110.5969 val tau20 -inf (best -inf @ 1) 4s
+  [agnn s43] ep   35 loss 11094.9470 val tau20 -inf (best -inf @ 1) 4s
+  [agnn s43] ep   36 loss 11079.3033 val tau20 -inf (best -inf @ 1) 4s
+  [agnn s43] ep   37 loss 11067.7754 val tau20 -inf (best -inf @ 1) 4s
+  [agnn s43] ep   38 loss 11053.8445 val tau20 -inf (best -inf @ 1) 4s
+  [agnn s43] ep   39 loss 11045.2102 val tau20 -inf (best -inf @ 1) 4s
+  [agnn s43] ep   40 loss 11033.0991 val tau20 -inf (best -inf @ 1) 4s
+  [agnn s43] ep   41 loss 11022.0640 val tau20 -inf (best -inf @ 1) 4s
+  [agnn s43] ep   42 loss 11020.3556 val tau20 -inf (best -inf @ 1) 4s
+  [agnn s43] ep   43 loss 11005.8603 val tau20 -inf (best -inf @ 1) 4s
+  [agnn s43] ep   44 loss 11001.4098 val tau20 -inf (best -inf @ 1) 4s
+  [agnn s43] ep   45 loss 10993.9931 val tau20 -inf (best -inf @ 1) 5s
+  [agnn s43] ep   46 loss 10989.6076 val tau20 -inf (best -inf @ 1) 5s
+  [agnn s43] ep   47 loss 10986.0868 val tau20 -inf (best -inf @ 1) 5s
+  [agnn s43] ep   48 loss 10983.8610 val tau20 -inf (best -inf @ 1) 5s
+  [agnn s43] ep   49 loss 10980.3471 val tau20 -inf (best -inf @ 1) 5s
+  [agnn s43] ep   50 loss 10977.8754 val tau20 -inf (best -inf @ 1) 5s
+  [agnn s43] ep   51 loss 10975.8371 val tau20 -inf (best -inf @ 1) 5s
+  [agnn s43] ep   52 loss 10974.2062 val tau20 -inf (best -inf @ 1) 5s
+  [agnn s43] ep   53 loss 10972.8912 val tau20 -inf (best -inf @ 1) 5s
+  [agnn s43] ep   54 loss 10971.4249 val tau20 -inf (best -inf @ 1) 5s
+  [agnn s43] ep   55 loss 10970.6599 val tau20 -inf (best -inf @ 1) 6s
+  [agnn s43] ep   56 loss 10969.3117 val tau20 -inf (best -inf @ 1) 6s
+  [agnn s43] ep   57 loss 10968.2969 val tau20 -inf (best -inf @ 1) 6s
+  [agnn s43] ep   58 loss 10967.3806 val tau20 -inf (best -inf @ 1) 6s
+  [agnn s43] ep   59 loss 10966.5906 val tau20 -inf (best -inf @ 1) 6s
+  [agnn s43] ep   60 loss 10965.9215 val tau20 -inf (best -inf @ 1) 6s
+  [agnn s43] ep   61 loss 10965.2206 val tau20 -inf (best -inf @ 1) 6s
+  [agnn s43] ep   62 loss 10964.5599 val tau20 -inf (best -inf @ 1) 6s
+  [agnn s43] ep   63 loss 10963.9434 val tau20 -inf (best -inf @ 1) 6s
+  [agnn s43] ep   64 loss 10963.3288 val tau20 -inf (best -inf @ 1) 6s
+  [agnn s43] ep   65 loss 10962.8090 val tau20 -inf (best -inf @ 1) 6s
+  [agnn s43] ep   66 loss 10962.3096 val tau20 -inf (best -inf @ 1) 7s
+  [agnn s43] ep   67 loss 10961.8200 val tau20 -inf (best -inf @ 1) 7s
+  [agnn s43] ep   68 loss 10961.3222 val tau20 -inf (best -inf @ 1) 7s
+  [agnn s43] ep   69 loss 10961.0635 val tau20 -inf (best -inf @ 1) 7s
+  [agnn s43] ep   70 loss 10960.5710 val tau20 -inf (best -inf @ 1) 7s
+  [agnn s43] ep   71 loss 10960.3070 val tau20 -inf (best -inf @ 1) 7s
+  [agnn s43] ep   72 loss 10959.9642 val tau20 -inf (best -inf @ 1) 7s
+  [agnn s43] ep   73 loss 10959.5155 val tau20 -inf (best -inf @ 1) 7s
+  [agnn s43] ep   74 loss 10959.1578 val tau20 -inf (best -inf @ 1) 7s
+  [agnn s43] ep   75 loss 10958.8314 val tau20 -inf (best -inf @ 1) 7s
+  [agnn s43] ep   76 loss 10958.4772 val tau20 -inf (best -inf @ 1) 8s
+  [agnn s43] ep   77 loss 10958.2153 val tau20 -inf (best -inf @ 1) 8s
+  [agnn s43] ep   78 loss 10957.8900 val tau20 -inf (best -inf @ 1) 8s
+  [agnn s43] ep   79 loss 10957.5465 val tau20 -inf (best -inf @ 1) 8s
+  [agnn s43] ep   80 loss 10957.2143 val tau20 -inf (best -inf @ 1) 8s
+  [agnn s43] ep   81 loss 10956.9538 val tau20 -inf (best -inf @ 1) 8s
+  [agnn s43] ep   82 loss 10956.6180 val tau20 -inf (best -inf @ 1) 8s
+  [agnn s43] ep   83 loss 10956.3923 val tau20 -inf (best -inf @ 1) 8s
+  [agnn s43] ep   84 loss 10956.1029 val tau20 -inf (best -inf @ 1) 8s
+  [agnn s43] ep   85 loss 10955.7699 val tau20 -inf (best -inf @ 1) 9s
+  [agnn s43] ep   86 loss 10955.4920 val tau20 -inf (best -inf @ 1) 9s
+  [agnn s43] ep   87 loss 10955.2054 val tau20 -inf (best -inf @ 1) 9s
+  [agnn s43] ep   88 loss 10954.9446 val tau20 -inf (best -inf @ 1) 9s
+  [agnn s43] ep   89 loss 10954.7108 val tau20 -inf (best -inf @ 1) 9s
+  [agnn s43] ep   90 loss 10954.4188 val tau20 -inf (best -inf @ 1) 9s
+  [agnn s43] ep   91 loss 10954.1860 val tau20 -inf (best -inf @ 1) 9s
+  [agnn s43] ep   92 loss 10953.9035 val tau20 -inf (best -inf @ 1) 9s
+  [agnn s43] ep   93 loss 10953.7476 val tau20 -inf (best -inf @ 1) 9s
+  [agnn s43] ep   94 loss 10953.4571 val tau20 -inf (best -inf @ 1) 9s
+  [agnn s43] ep   95 loss 10953.1809 val tau20 -inf (best -inf @ 1) 10s
+  [agnn s43] ep   96 loss 10952.9797 val tau20 -inf (best -inf @ 1) 10s
+  [agnn s43] ep   97 loss 10952.7604 val tau20 -inf (best -inf @ 1) 10s
+  [agnn s43] ep   98 loss 10952.4851 val tau20 -inf (best -inf @ 1) 10s
+  [agnn s43] ep   99 loss 10952.3239 val tau20 -inf (best -inf @ 1) 10s
+  [agnn s43] ep  100 loss 10952.0647 val tau20 -inf (best -inf @ 1) 10s
+  [agnn s43] ep  101 loss 10951.8226 val tau20 -inf (best -inf @ 1) 10s
+  [agnn s44] ep    1 loss 17500648.7015 val tau20 -inf (best -inf @ 1) 0s
+  [agnn s44] ep    2 loss 6697854.8652 val tau20 -inf (best -inf @ 1) 0s
+  [agnn s44] ep    3 loss 692237.8869 val tau20 -inf (best -inf @ 1) 0s
+  [agnn s44] ep    4 loss 348359.5801 val tau20 -inf (best -inf @ 1) 0s
+  [agnn s44] ep    5 loss 305705.7706 val tau20 -inf (best -inf @ 1) 1s
+  [agnn s44] ep    6 loss 166234.0325 val tau20 -inf (best -inf @ 1) 1s
+  [agnn s44] ep    7 loss 95876.3301 val tau20 -inf (best -inf @ 1) 1s
+  [agnn s44] ep    8 loss 21670.1255 val tau20 -inf (best -inf @ 1) 1s
+  [agnn s44] ep    9 loss 10935.7204 val tau20 -inf (best -inf @ 1) 1s
+  [agnn s44] ep   10 loss 10935.7204 val tau20 -inf (best -inf @ 1) 1s
+  [agnn s44] ep   11 loss 10935.7204 val tau20 -inf (best -inf @ 1) 1s
+  [agnn s44] ep   12 loss 10935.7204 val tau20 -inf (best -inf @ 1) 1s
+  [agnn s44] ep   13 loss 10935.7204 val tau20 -inf (best -inf @ 1) 1s
+  [agnn s44] ep   14 loss 10935.7204 val tau20 -inf (best -inf @ 1) 2s
+  [agnn s44] ep   15 loss 10935.7204 val tau20 -inf (best -inf @ 1) 2s
+  [agnn s44] ep   16 loss 10935.7204 val tau20 -inf (best -inf @ 1) 2s
+  [agnn s44] ep   17 loss 10935.7204 val tau20 -inf (best -inf @ 1) 2s
+  [agnn s44] ep   18 loss 10935.7204 val tau20 -inf (best -inf @ 1) 2s
+  [agnn s44] ep   19 loss 10935.7204 val tau20 -inf (best -inf @ 1) 2s
+  [agnn s44] ep   20 loss 10935.7204 val tau20 -inf (best -inf @ 1) 2s
+  [agnn s44] ep   21 loss 10935.7204 val tau20 -inf (best -inf @ 1) 2s
+  [agnn s44] ep   22 loss 10935.7204 val tau20 -inf (best -inf @ 1) 2s
+  [agnn s44] ep   23 loss 10935.7204 val tau20 -inf (best -inf @ 1) 2s
+  [agnn s44] ep   24 loss 10935.7204 val tau20 -inf (best -inf @ 1) 3s
+  [agnn s44] ep   25 loss 10935.7204 val tau20 -inf (best -inf @ 1) 3s
+  [agnn s44] ep   26 loss 10935.7204 val tau20 -inf (best -inf @ 1) 3s
+  [agnn s44] ep   27 loss 10935.7204 val tau20 -inf (best -inf @ 1) 3s
+  [agnn s44] ep   28 loss 10935.7204 val tau20 -inf (best -inf @ 1) 3s
+  [agnn s44] ep   29 loss 10935.7204 val tau20 -inf (best -inf @ 1) 3s
+  [agnn s44] ep   30 loss 10935.7204 val tau20 -inf (best -inf @ 1) 3s
+  [agnn s44] ep   31 loss 10935.7204 val tau20 -inf (best -inf @ 1) 3s
+  [agnn s44] ep   32 loss 10935.7204 val tau20 -inf (best -inf @ 1) 3s
+  [agnn s44] ep   33 loss 10935.7204 val tau20 -inf (best -inf @ 1) 3s
+  [agnn s44] ep   34 loss 10935.7204 val tau20 -inf (best -inf @ 1) 4s
+  [agnn s44] ep   35 loss 10935.7204 val tau20 -inf (best -inf @ 1) 4s
+  [agnn s44] ep   36 loss 10935.7204 val tau20 -inf (best -inf @ 1) 4s
+  [agnn s44] ep   37 loss 10935.7204 val tau20 -inf (best -inf @ 1) 4s
+  [agnn s44] ep   38 loss 10935.7204 val tau20 -inf (best -inf @ 1) 4s
+  [agnn s44] ep   39 loss 10935.7204 val tau20 -inf (best -inf @ 1) 4s
+  [agnn s44] ep   40 loss 10935.7204 val tau20 -inf (best -inf @ 1) 4s
+  [agnn s44] ep   41 loss 10935.7204 val tau20 -inf (best -inf @ 1) 4s
+  [agnn s44] ep   42 loss 10935.7204 val tau20 -inf (best -inf @ 1) 4s
+  [agnn s44] ep   43 loss 10935.7204 val tau20 -inf (best -inf @ 1) 4s
+  [agnn s44] ep   44 loss 10935.7204 val tau20 -inf (best -inf @ 1) 5s
+  [agnn s44] ep   45 loss 10935.7204 val tau20 -inf (best -inf @ 1) 5s
+  [agnn s44] ep   46 loss 10935.7204 val tau20 -inf (best -inf @ 1) 5s
+  [agnn s44] ep   47 loss 10935.7204 val tau20 -inf (best -inf @ 1) 5s
+  [agnn s44] ep   48 loss 10935.7204 val tau20 -inf (best -inf @ 1) 5s
+  [agnn s44] ep   49 loss 10935.7204 val tau20 -inf (best -inf @ 1) 5s
+  [agnn s44] ep   50 loss 10935.7204 val tau20 -inf (best -inf @ 1) 5s
+  [agnn s44] ep   51 loss 10935.7204 val tau20 -inf (best -inf @ 1) 5s
+  [agnn s44] ep   52 loss 10935.7204 val tau20 -inf (best -inf @ 1) 5s
+  [agnn s44] ep   53 loss 10935.7204 val tau20 -inf (best -inf @ 1) 5s
+  [agnn s44] ep   54 loss 10935.7204 val tau20 -inf (best -inf @ 1) 6s
+  [agnn s44] ep   55 loss 10935.7204 val tau20 -inf (best -inf @ 1) 6s
+  [agnn s44] ep   56 loss 10935.7204 val tau20 -inf (best -inf @ 1) 6s
+  [agnn s44] ep   57 loss 10935.7204 val tau20 -inf (best -inf @ 1) 6s
+  [agnn s44] ep   58 loss 10935.7204 val tau20 -inf (best -inf @ 1) 6s
+  [agnn s44] ep   59 loss 10935.7204 val tau20 -inf (best -inf @ 1) 6s
+  [agnn s44] ep   60 loss 10935.7204 val tau20 -inf (best -inf @ 1) 6s
+  [agnn s44] ep   61 loss 10935.7204 val tau20 -inf (best -inf @ 1) 6s
+  [agnn s44] ep   62 loss 10935.7204 val tau20 -inf (best -inf @ 1) 6s
+  [agnn s44] ep   63 loss 10935.7204 val tau20 -inf (best -inf @ 1) 6s
+  [agnn s44] ep   64 loss 10935.7204 val tau20 -inf (best -inf @ 1) 6s
+  [agnn s44] ep   65 loss 10935.7204 val tau20 -inf (best -inf @ 1) 7s
+  [agnn s44] ep   66 loss 10935.7204 val tau20 -inf (best -inf @ 1) 7s
+  [agnn s44] ep   67 loss 10935.7204 val tau20 -inf (best -inf @ 1) 7s
+  [agnn s44] ep   68 loss 10935.7204 val tau20 -inf (best -inf @ 1) 7s
+  [agnn s44] ep   69 loss 10935.7204 val tau20 -inf (best -inf @ 1) 7s
+  [agnn s44] ep   70 loss 10935.7204 val tau20 -inf (best -inf @ 1) 7s
+  [agnn s44] ep   71 loss 10935.7204 val tau20 -inf (best -inf @ 1) 7s
+  [agnn s44] ep   72 loss 10935.7204 val tau20 -inf (best -inf @ 1) 7s
+  [agnn s44] ep   73 loss 10935.7204 val tau20 -inf (best -inf @ 1) 7s
+  [agnn s44] ep   74 loss 10935.7204 val tau20 -inf (best -inf @ 1) 7s
+  [agnn s44] ep   75 loss 10935.7204 val tau20 -inf (best -inf @ 1) 8s
+  [agnn s44] ep   76 loss 10935.7204 val tau20 -inf (best -inf @ 1) 8s
+  [agnn s44] ep   77 loss 10935.7204 val tau20 -inf (best -inf @ 1) 8s
+  [agnn s44] ep   78 loss 10935.7204 val tau20 -inf (best -inf @ 1) 8s
+  [agnn s44] ep   79 loss 10935.7204 val tau20 -inf (best -inf @ 1) 8s
+  [agnn s44] ep   80 loss 10935.7204 val tau20 -inf (best -inf @ 1) 8s
+  [agnn s44] ep   81 loss 10935.7204 val tau20 -inf (best -inf @ 1) 8s
+  [agnn s44] ep   82 loss 10935.7204 val tau20 -inf (best -inf @ 1) 8s
+  [agnn s44] ep   83 loss 10935.7204 val tau20 -inf (best -inf @ 1) 8s
+  [agnn s44] ep   84 loss 10935.7204 val tau20 -inf (best -inf @ 1) 9s
+  [agnn s44] ep   85 loss 10935.7204 val tau20 -inf (best -inf @ 1) 9s
+  [agnn s44] ep   86 loss 10935.7204 val tau20 -inf (best -inf @ 1) 9s
+  [agnn s44] ep   87 loss 10935.7204 val tau20 -inf (best -inf @ 1) 9s
+  [agnn s44] ep   88 loss 10935.7204 val tau20 -inf (best -inf @ 1) 9s
+  [agnn s44] ep   89 loss 10935.7204 val tau20 -inf (best -inf @ 1) 9s
+  [agnn s44] ep   90 loss 10935.7204 val tau20 -inf (best -inf @ 1) 9s
+  [agnn s44] ep   91 loss 10935.7204 val tau20 -inf (best -inf @ 1) 9s
+  [agnn s44] ep   92 loss 10935.7204 val tau20 -inf (best -inf @ 1) 9s
+  [agnn s44] ep   93 loss 10935.7204 val tau20 -inf (best -inf @ 1) 9s
+  [agnn s44] ep   94 loss 10935.7204 val tau20 -inf (best -inf @ 1) 9s
+  [agnn s44] ep   95 loss 10935.7204 val tau20 -inf (best -inf @ 1) 10s
+  [agnn s44] ep   96 loss 10935.7204 val tau20 -inf (best -inf @ 1) 10s
+  [agnn s44] ep   97 loss 10935.7204 val tau20 -inf (best -inf @ 1) 10s
+  [agnn s44] ep   98 loss 10935.7204 val tau20 -inf (best -inf @ 1) 10s
+  [agnn s44] ep   99 loss 10935.7204 val tau20 -inf (best -inf @ 1) 10s
+  [agnn s44] ep  100 loss 10935.7204 val tau20 -inf (best -inf @ 1) 10s
+  [agnn s44] ep  101 loss 10935.7204 val tau20 -inf (best -inf @ 1) 10s
+E:\Honors Project\Implementation Codes\Third_Phase\weighted_model_hybrid_global_local\review edits\.venv_gpu\Lib\site-packages\torch\nn\modules\conv.py:548: UserWarning: Using padding='same' with even kernel lengths and odd dilation may require a zero-padded copy of the input be created (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\pytorch\aten\src\ATen\native\Convolution.cpp:1025.)
+  return F.conv2d(
+  evaluated carrib.txt
+  evaluated synthetic_sf_1100.txt
+  evaluated synthetic_sf_2100.txt
+  evaluated cargoshipsBB.txt
+  evaluated karate.txt
+  evaluated synthetic_test_sf_1000.txt
+  evaluated synthetic_test_sf_1300.txt
+  evaluated synthetic_test_sf_1750.txt
+  evaluated synthetic_test_sf_2000.txt
+  evaluated synthetic_test_sf_220.txt
+  evaluated synthetic_test_sf_2250.txt
+  evaluated synthetic_test_sf_2450.txt
+  evaluated synthetic_test_sf_250.txt
+  evaluated synthetic_test_sf_2750.txt
+  evaluated synthetic_test_sf_2950.txt
+  evaluated synthetic_test_sf_450.txt
+  evaluated synthetic_test_sf_500.txt
+  evaluated synthetic_test_sf_5000.txt
+  evaluated synthetic_test_sf_750.txt
+  evaluated synthetic_test_sf_950.txt
+                                 method  test_tau20_ref  test_overlap20_ref  test_tau20  test_overlap20  val_tau20  time_to_rank_s  train_time_s_3seeds  ours_wins_tau20_ref  ours_losses_tau20_ref  wilcoxon_p_tau20_ref  wilcoxon_p_tau20
+0                     Ours (Hybrid G-L)        0.906463            0.951941    0.790774        0.880090   0.794147        2.693539          2098.319211                  NaN                    NaN                   NaN               NaN
+1      RCNN - weighted (Yu et al. 2020)        0.450776            0.581420    0.456874        0.576880   0.611418        1.447540          2057.130316                 17.0                    0.0              0.000015          0.000015
+2  InfGCN - weighted (Zhao et al. 2020)        0.696087            0.849914    0.683943        0.808901   0.737635       57.570453           534.981687                 17.0                    0.0              0.000015          0.000531
+3   CGNN - weighted (Zhang et al. 2022)        0.616896            0.764383    0.585701        0.743739   0.685590        0.903354           101.111204                 17.0                    0.0              0.000015          0.000015
+4   LCNN - weighted (Ahmad et al. 2024)        0.750963            0.906055    0.688670        0.858948   0.770602        3.701423          1620.642518                 17.0                    0.0              0.000015          0.000015
+5   AGNN - weighted (Xiong et al. 2024)        0.775598            0.883347    0.726800        0.829366   0.761378        4.981543            31.251076                 17.0                    0.0              0.000015          0.002090
+weighted exit 0

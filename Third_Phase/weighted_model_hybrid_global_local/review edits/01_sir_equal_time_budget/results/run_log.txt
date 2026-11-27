@@ -1,0 +1,103 @@
+
+carrib.txt  [val]  n=249  m=3492
+  model: tau20=0.9490 ov20=0.959 time=0.35s {'global_features': 0.057645299937576056, 'local_centralities': 0.025646600173786283, 'local_patches': 0.08319949987344444, 'inference': 0.17882460006512702, 'total': 0.3453160000499338}
+  SIR needs R=2000 (1.886409333286186s) to match tau20, R=500 to match overlap; live-edge 500 runs=0.47s; original simulator=1.0s
+
+synthetic_sf_1100.txt  [val]  n=1100  m=3294
+  model: tau20=0.9011 ov20=0.959 time=1.44s {'global_features': 0.22412190004251897, 'local_centralities': 0.24367730016820133, 'local_patches': 0.25324350013397634, 'inference': 0.7150342999957502, 'total': 1.4360770003404468}
+  SIR needs R=None (Nones) to match tau20, R=None to match overlap; live-edge 500 runs=1.98s; original simulator=1.4s
+
+synthetic_sf_2100.txt  [val]  n=2100  m=6294
+  model: tau20=0.8925 ov20=0.938 time=3.28s {'global_features': 0.6697039999999106, 'local_centralities': 0.8653564997948706, 'local_patches': 0.3995518998708576, 'inference': 1.347647000104189, 'total': 3.2822593997698277}
+  SIR needs R=None (Nones) to match tau20, R=None to match overlap; live-edge 500 runs=3.89s; original simulator=2.5s
+
+cargoshipsBB.txt  [test]  n=821  m=4342
+  model: tau20=0.8824 ov20=0.957 time=1.05s {'global_features': 0.1791890999302268, 'local_centralities': 0.18562320014461875, 'local_patches': 0.15245209983550012, 'inference': 0.5340331001207232, 'total': 1.051297500031069}
+  SIR needs R=1000 (2.9794758999875435s) to match tau20, R=2000 to match overlap; live-edge 500 runs=1.49s; original simulator=13.8s
+
+karate.txt  [test]  n=34  m=78
+  model: tau20=1.0000 ov20=0.833 time=0.03s {'global_features': 0.0045813999604433775, 'local_centralities': 0.0006277000065892935, 'local_patches': 0.005695600062608719, 'inference': 0.02003429993055761, 'total': 0.030938999960199}
+  SIR needs R=None (Nones) to match tau20, R=20 to match overlap; live-edge 500 runs=0.08s; original simulator=0.1s
+
+synthetic_test_sf_1000.txt  [test]  n=1000  m=3984
+  model: tau20=0.8856 ov20=0.970 time=1.27s {'global_features': 0.17653300007805228, 'local_centralities': 0.2739999999757856, 'local_patches': 0.17798060015775263, 'inference': 0.6430118000134826, 'total': 1.271525400225073}
+  SIR needs R=2000 (7.593257233422871s) to match tau20, R=None to match overlap; live-edge 500 runs=1.99s; original simulator=0.7s
+
+synthetic_test_sf_1300.txt  [test]  n=1300  m=3894
+  model: tau20=0.9127 ov20=0.958 time=1.84s {'global_features': 0.27472619991749525, 'local_centralities': 0.3357468999456614, 'local_patches': 0.23328880011104047, 'inference': 0.9924365999177098, 'total': 1.836198499891907}
+  SIR needs R=None (Nones) to match tau20, R=None to match overlap; live-edge 500 runs=2.39s; original simulator=1.3s
+
+synthetic_test_sf_1750.txt  [test]  n=1750  m=5244
+  model: tau20=0.9037 ov20=0.969 time=2.63s {'global_features': 0.48027479997836053, 'local_centralities': 0.6244344001170248, 'local_patches': 0.31328130001202226, 'inference': 1.2164561999961734, 'total': 2.634446700103581}
+  SIR needs R=None (Nones) to match tau20, R=None to match overlap; live-edge 500 runs=3.29s; original simulator=2.1s
+
+synthetic_test_sf_2000.txt  [test]  n=2000  m=7984
+  model: tau20=0.8807 ov20=0.943 time=3.73s {'global_features': 0.7536454999353737, 'local_centralities': 1.0342481001280248, 'local_patches': 0.3790592001751065, 'inference': 1.558811099966988, 'total': 3.725763900205493}
+  SIR needs R=2000 (15.18999363334539s) to match tau20, R=1000 to match overlap; live-edge 500 runs=3.77s; original simulator=2.2s
+
+synthetic_test_sf_220.txt  [test]  n=220  m=654
+  model: tau20=0.9514 ov20=0.955 time=0.18s {'global_features': 0.013154699932783842, 'local_centralities': 0.0095531998667866, 'local_patches': 0.03758529992774129, 'inference': 0.12442220002412796, 'total': 0.1847153997514397}
+  SIR needs R=None (Nones) to match tau20, R=1000 to match overlap; live-edge 500 runs=0.41s; original simulator=0.4s
+
+synthetic_test_sf_2250.txt  [test]  n=2250  m=6744
+  model: tau20=0.8937 ov20=0.956 time=3.57s {'global_features': 0.7670987998135388, 'local_centralities': 0.9654387000482529, 'local_patches': 0.41108220000751317, 'inference': 1.42822919995524, 'total': 3.571848899824545}
+  SIR needs R=None (Nones) to match tau20, R=None to match overlap; live-edge 500 runs=3.97s; original simulator=2.9s
+
+synthetic_test_sf_2450.txt  [test]  n=2450  m=7344
+  model: tau20=0.9013 ov20=0.945 time=4.04s {'global_features': 0.8912435001693666, 'local_centralities': 1.1267621999140829, 'local_patches': 0.43182210018858314, 'inference': 1.5942039999645203, 'total': 4.044031800236553}
+  SIR needs R=None (Nones) to match tau20, R=None to match overlap; live-edge 500 runs=4.34s; original simulator=4.6s
+
+synthetic_test_sf_250.txt  [test]  n=250  m=984
+  model: tau20=0.8580 ov20=0.980 time=0.22s {'global_features': 0.01758380001410842, 'local_centralities': 0.01610959996469319, 'local_patches': 0.04219740000553429, 'inference': 0.14208440016955137, 'total': 0.21797520015388727}
+  SIR needs R=500 (0.40301410007911426s) to match tau20, R=1000 to match overlap; live-edge 500 runs=0.40s; original simulator=0.9s
+
+synthetic_test_sf_2750.txt  [test]  n=2750  m=8244
+  model: tau20=0.9002 ov20=0.945 time=4.88s {'global_features': 1.1190051999874413, 'local_centralities': 1.4847705999854952, 'local_patches': 0.49636970018036664, 'inference': 1.7834127999376506, 'total': 4.883558300090954}
+  SIR needs R=None (Nones) to match tau20, R=None to match overlap; live-edge 500 runs=5.04s; original simulator=2.9s
+
+synthetic_test_sf_2950.txt  [test]  n=2950  m=8844
+  model: tau20=0.8816 ov20=0.951 time=5.28s {'global_features': 1.2801318999845535, 'local_centralities': 1.629972499795258, 'local_patches': 0.5226946000475436, 'inference': 1.85201850021258, 'total': 5.284817500039935}
+  SIR needs R=None (Nones) to match tau20, R=None to match overlap; live-edge 500 runs=5.25s; original simulator=2.2s
+
+synthetic_test_sf_450.txt  [test]  n=450  m=1344
+  model: tau20=0.9151 ov20=0.967 time=0.44s {'global_features': 0.040511699859052896, 'local_centralities': 0.03738239989615977, 'local_patches': 0.07498300005681813, 'inference': 0.2856936000753194, 'total': 0.4385706998873502}
+  SIR needs R=None (Nones) to match tau20, R=None to match overlap; live-edge 500 runs=0.76s; original simulator=0.6s
+
+synthetic_test_sf_500.txt  [test]  n=500  m=1984
+  model: tau20=0.9115 ov20=0.960 time=0.51s {'global_features': 0.05347090004943311, 'local_centralities': 0.06580900005064905, 'local_patches': 0.08595699979923666, 'inference': 0.3072550999931991, 'total': 0.5124919998925179}
+  SIR needs R=1000 (1.6848200000046443s) to match tau20, R=500 to match overlap; live-edge 500 runs=0.85s; original simulator=0.9s
+
+synthetic_test_sf_5000.txt  [test]  n=5000  m=19984
+  model: tau20=0.8859 ov20=0.950 time=14.26s {'global_features': 3.908530400134623, 'local_centralities': 6.286028400063515, 'local_patches': 0.9049003999680281, 'inference': 3.1579942998941988, 'total': 14.257453500060365}
+  SIR needs R=None (Nones) to match tau20, R=2000 to match overlap; live-edge 500 runs=9.92s; original simulator=4.6s
+
+synthetic_test_sf_750.txt  [test]  n=750  m=2244
+  model: tau20=0.9319 ov20=0.967 time=0.77s {'global_features': 0.09613469988107681, 'local_centralities': 0.10836790013127029, 'local_patches': 0.1292364001274109, 'inference': 0.4393296998459846, 'total': 0.7730686999857426}
+  SIR needs R=None (Nones) to match tau20, R=None to match overlap; live-edge 500 runs=1.30s; original simulator=0.8s
+
+synthetic_test_sf_950.txt  [test]  n=950  m=2844
+  model: tau20=0.9141 ov20=0.979 time=1.07s {'global_features': 0.1479388999287039, 'local_centralities': 0.17119050002656877, 'local_patches': 0.16433500009588897, 'inference': 0.5879934998229146, 'total': 1.0714578998740762}
+  SIR needs R=None (Nones) to match tau20, R=None to match overlap; live-edge 500 runs=1.72s; original simulator=1.2s
+
+                        dataset split  nodes  edges      beta  mean_outbreak_frac  model_tau20  model_overlap20  paper_labels_tau20  paper_labels_overlap20  model_tau20_vs_labels  sir500_tau20_vs_labels  model_time_s  model_time_global_s  model_time_local_s  model_time_inference_s  sir_R_to_match_tau20  sir_time_to_match_tau20_s  sir_R_to_match_overlap20  sir_time_to_match_overlap20_s  sir500_tau20  sir500_time_s  original_simulator_500runs_time_s  sir_time_to_match_over_model_time
+0                   carrib.txt   val    249   3492  0.708178            0.007312     0.948980         0.959184            0.908163                0.938776               0.899660                0.875531      0.345316             0.057645            0.108846                0.178825                2000.0                   1.886409                     500.0                       0.473631      0.919346       0.473631                           0.995247                           5.462849
+1        synthetic_sf_1100.txt   val   1100   3294  0.445381            0.001484     0.901098         0.959091            0.762643                0.845455               0.753864                0.688473      1.436077             0.224122            0.496921                0.715034                   NaN                        NaN                       NaN                            NaN      0.742016       1.984659                           1.388992                                NaN
+2        synthetic_sf_2100.txt   val   2100   6294  0.525597            0.000732     0.892456         0.938095            0.732501                0.816667               0.728915                0.671754      3.282259             0.669704            1.264908                1.347647                   NaN                        NaN                       NaN                            NaN      0.727953       3.890196                           2.511170                                NaN
+3             cargoshipsBB.txt  test    821   4342  0.390334            0.036863     0.882388         0.957317            0.852761                0.957317               0.844381                0.825513      1.051298             0.179189            0.338075                0.534033                1000.0                   2.979476                    2000.0                       5.923813      0.881526       1.490518                          13.786556                           2.834094
+4                   karate.txt  test     34     78  0.223025            0.184157     1.000000         0.833333            0.866667                0.833333               0.866667                0.911111      0.030939             0.004581            0.006323                0.020034                   NaN                        NaN                      20.0                       0.003877      0.955556       0.083343                           0.061873                                NaN
+5   synthetic_test_sf_1000.txt  test   1000   3984  0.489746            0.002209     0.885600         0.970000            0.822187                0.940000               0.798733                0.789553      1.271525             0.176533            0.451981                0.643012                2000.0                   7.593257                       NaN                            NaN      0.832989       1.986060                           0.696900                           5.971770
+6   synthetic_test_sf_1300.txt  test   1300   3894  0.399597            0.001270     0.912709         0.957692            0.763229                0.838462               0.771499                0.716224      1.836198             0.274726            0.569036                0.992437                   NaN                        NaN                       NaN                            NaN      0.771200       2.391621                           1.343089                                NaN
+7   synthetic_test_sf_1750.txt  test   1750   5244  0.442258            0.000842     0.903653         0.968571            0.737833                0.828571               0.760717                0.686413      2.634447             0.480275            0.937716                1.216456                   NaN                        NaN                       NaN                            NaN      0.717779       3.291773                           2.098486                                NaN
+8   synthetic_test_sf_2000.txt  test   2000   7984  0.665724            0.001641     0.880745         0.942500            0.849387                0.925000               0.816044                0.795211      3.725764             0.753645            1.413307                1.558811                2000.0                  15.189994                    1000.0                       7.610044      0.837691       3.770642                           2.213060                           4.077015
+9    synthetic_test_sf_220.txt  test    220    654  0.529976            0.011660     0.951374         0.954545            0.855632                0.931818               0.845056                0.801828      0.184715             0.013155            0.047138                0.124422                   NaN                        NaN                    1000.0                       0.845687      0.868012       0.405525                           0.382603                                NaN
+10  synthetic_test_sf_2250.txt  test   2250   6744  0.518228            0.000767     0.893691         0.955556            0.745869                0.835556               0.741285                0.682270      3.571849             0.767099            1.376521                1.428229                   NaN                        NaN                       NaN                            NaN      0.734934       3.971900                           2.874870                                NaN
+11  synthetic_test_sf_2450.txt  test   2450   7344  0.437052            0.000607     0.901315         0.944898            0.713891                0.808163               0.706269                0.652986      4.044032             0.891244            1.558584                1.594204                   NaN                        NaN                       NaN                            NaN      0.706314       4.341190                           4.588850                                NaN
+12   synthetic_test_sf_250.txt  test    250    984  0.724617            0.028550     0.857959         0.980000            0.910204                0.980000               0.853061                0.858503      0.217975             0.017584            0.058307                0.142084                 500.0                   0.403014                    1000.0                       0.809901      0.881905       0.403014                           0.875484                           1.848899
+13  synthetic_test_sf_2750.txt  test   2750   8244  0.414534            0.000529     0.900199         0.945455            0.691135                0.803636               0.691405                0.629979      4.883558             1.119005            1.981140                1.783413                   NaN                        NaN                       NaN                            NaN      0.695280       5.039392                           2.912814                                NaN
+14  synthetic_test_sf_2950.txt  test   2950   8844  0.466332            0.000498     0.881627         0.950847            0.703788                0.808475               0.682698                0.606078      5.284818             1.280132            2.152667                1.852019                   NaN                        NaN                       NaN                            NaN      0.696986       5.250572                           2.165964                                NaN
+15   synthetic_test_sf_450.txt  test    450   1344  0.518203            0.004598     0.915106         0.966667            0.807294                0.922222               0.811790                0.778028      0.438571             0.040512            0.112365                0.285694                   NaN                        NaN                       NaN                            NaN      0.797034       0.764914                           0.610666                                NaN
+16   synthetic_test_sf_500.txt  test    500   1984  0.614400            0.008439     0.911515         0.960000            0.874634                0.950000               0.856854                0.836283      0.512492             0.053471            0.151766                0.307255                1000.0                   1.684820                     500.0                       0.849455      0.884218       0.849455                           0.932922                           3.287505
+17  synthetic_test_sf_5000.txt  test   5000  19984  0.614080            0.000425     0.885927         0.950000            0.812391                0.900000               0.788733                0.748389     14.257454             3.908530            7.190929                3.157994                   NaN                        NaN                    2000.0                      40.010251      0.802316       9.915997                           4.619200                                NaN
+18   synthetic_test_sf_750.txt  test    750   2244  0.455517            0.002401     0.931943         0.966667            0.803778                0.886667               0.809115                0.777335      0.773069             0.096135            0.237604                0.439330                   NaN                        NaN                       NaN                            NaN      0.812628       1.296948                           0.844511                                NaN
+19   synthetic_test_sf_950.txt  test    950   2844  0.458489            0.001852     0.914119         0.978947            0.766715                0.868421               0.798852                0.728247      1.071458             0.147939            0.335526                0.587993                   NaN                        NaN                       NaN                            NaN      0.761266       1.724381                           1.212794                                NaN
+saved -> E:\Honors Project\Implementation Codes\Third_Phase\weighted_model_hybrid_global_local\review edits\01_sir_equal_time_budget\results

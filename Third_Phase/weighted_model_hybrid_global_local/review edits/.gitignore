@@ -1,0 +1,10 @@
+# Local GPU environment (4.7 GB) and pip temp
+.venv_gpu/
+.pip_tmp/
+
+# Re-creatable caches (SIR references, input features, embeddings; ~1 GB)
+cache/
+
+# Downloaded journal papers (publisher copyright) - keep only our own architecture diagrams
+03_ml_baselines/Paper/1-s2.0-*.pdf
+03_ml_baselines/Paper/s10489-*.pdf
