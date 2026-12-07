@@ -111,10 +111,14 @@ def path_net(key, path):
 
 # ------------------------------------------------------------------ rankings
 def ranking(score, rng=None):
-    """Node indices from highest to lowest score; ties broken at random (fixed seed)."""
+    """Node indices from highest to lowest score; ties broken at random (fixed seed).
+    NaN or -inf (e.g. people who cannot be ranked) go last."""
     rng = rng or np.random.default_rng(0)
-    jitter = rng.random(len(score)) * 1e-9 * (np.nanstd(score) + 1e-12)
-    return np.argsort(-(np.nan_to_num(score, nan=-np.inf) + jitter), kind="stable")
+    score = np.where(np.isfinite(score), score, -np.inf)
+    fin = np.isfinite(score)
+    spread = np.std(score[fin]) if fin.any() else 0.0
+    jitter = rng.random(len(score)) * 1e-9 * (spread + 1e-12)
+    return np.argsort(-(score + jitter), kind="stable")
 
 
 # ------------------------------------------------------------------ vaccination

@@ -64,11 +64,36 @@ much the spreading itself changes between views, so it is close to the best any 
   top-20% spreaders are the same in face-to-face and co-location data, and about 48% from one day to the
   next. The 2 m vs 1 m change matters much less (77% are the same).
 - **Day 1 -> day 2 vaccination** (vaccinate the day-1 top 10% before a day-2 outbreak, 12 sites): Ours
-  0.405, Strength 0.429, W-Betw 0.418, true day-1 spreaders 0.399, random 0.358. A detector that already
-  knew the day-2 contacts would reach 0.629. The gap from about 0.40 to 0.63 is caused by contacts
-  changing from day to day. **Block 3 should target this gap** with temporal features (how many days a
+  0.502, Strength 0.540, W-Betw 0.529, Deep6 0.514, true day-1 spreaders 0.477, random 0.358. A detector that
+  already knew the day-2 contacts would reach 0.629. The gap from about 0.50 to 0.63 is caused by contacts
+  changing from day to day. (Corrected on Dec 7: the first version ranked people not seen on day 1 wrongly,
+  which put the day-1 lists in index order at 9 of 12 sites; the ranking metrics were not affected.) **Block 3 should target this gap** with temporal features (how many days a
   person is active, how regular their contacts are), so that the ranking favours people who are central on
   every day, not only on the observed day.
+
+## 3. Vaccination step 1: smarter selection (done Dec 7, planned for Nov 23)
+The same scores, turned into a vaccination list in two new ways (no retraining):
+- **Discount:** pick people one at a time. After vaccinating v, lower each contact's score:
+  s_j <- s_j * (1 - c_jv / C_j), where c_jv is the contact time between j and v and C_j is j's total contact time
+  (scores are first turned into rank percentiles).
+- **Adaptive:** vaccinate 2.5% at a time, remove them, recompute the scores on the remaining network, repeat.
+
+Both rules were also applied to Strength, so the comparison is fair. Mean outbreak reduction, 26 networks:
+
+| % vaccinated | Ours top-k | **Ours + discount** | Ours + adaptive | Strength top-k | Strength + discount | Strength + adaptive | True SIR ranking |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2.5% | 0.337 | **0.386** | 0.337 | 0.334 | 0.365 | 0.334 | 0.350 |
+| 5% | 0.513 | **0.588** | 0.566 | 0.548 | 0.562 | 0.561 | 0.521 |
+| 10% | 0.670 | **0.754** | 0.750 | 0.724 | 0.741 | 0.749 | 0.675 |
+| 20% | 0.817 | 0.857 | 0.864 | 0.840 | 0.856 | **0.864** | 0.799 |
+
+- **Ours + discount is now the best plan at 2.5%, 5% and 10% vaccinated.** At 10% it beats plain Strength on
+  21 of 26 networks, and Strength with the same discount rule on 17 of 26.
+- The discount rule fixes the redundancy problem: our top-k went from 0.670 to 0.754 at 10%, now above
+  vaccinating the true top spreaders (0.675).
+- At 15-20% all the smarter plans are close (0.82-0.86). Adaptive Strength catches up there, because by then
+  most of the main hubs are already vaccinated.
+- Details: `results/selection_report.md`, `results/fig_selection_curves.png`, script `run_selection.py`.
 
 ## Recommendation for Block 3 and Block 4
 1. Temporal features (Block 3): measure consistency across days, aiming at the day-1 -> day-2 gap.

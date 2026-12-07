@@ -59,7 +59,7 @@ anything unfinished, or to rest if the block is done.
     are clustered, so vaccinating all of them is redundant). Day-to-day contact changes cap the day-2 result.
 
 **Nov 23: Buffer** (Block 2 finished early, so use it for vaccination step 1)
-- [ ] **Vaccination step 1: smarter selection, no retraining.** Pick people one at a time instead of taking the
+- [x] **Vaccination step 1: smarter selection, no retraining.** (done Dec 7, see section 3 of `block2/BLOCK2_SUMMARY.md`) Pick people one at a time instead of taking the
   top k% at once. After vaccinating v, lower each contact's score: s_j <- s_j * (1 - c_jv / C_j), where c_jv is the
   contact time between j and v and C_j is j's total contact time. Also try adaptive re-ranking: vaccinate the top
   1-2%, recompute the scores on the remaining network, repeat. Rerun `block2/run_vaccination.py` and compare with
